@@ -1,6 +1,16 @@
 {
   "redirects": [
     {
+      "source": "/nos-cataloguesCatalogues",
+      "destination": "/nos-catalogues/",
+      "permanent": true
+    },
+    {
+      "source": "/_files/ugd/65f5bf_7cc690e791a04d15ab11080a7e6fc88b.pdf",
+      "destination": "/catalogues/catalogue-robalex.pdf",
+      "permanent": true
+    },
+    {
       "source": "/catalogues/catalogue-triopan.pdf",
       "destination": "/catalogues/catalogue-signaux-pliants-triopan.pdf",
       "permanent": true
