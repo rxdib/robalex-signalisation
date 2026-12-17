@@ -10,10 +10,10 @@ test('nos catalogues page uses the updated catalogue hierarchy and cleaner copy'
   const pageSource = readFileSync(pagePath, 'utf8')
   const expectedStrings = [
     "badge: 'Catalogue Triopan'",
-    "title: 'Catalogue Triopan'",
+    "title: 'Catalogue signaux pliants Triopan'",
     "kicker: 'Signaux pliants'",
     "badge: 'Robalex Signalisation Sàrl'",
-    "title: 'Catalogue 2026'",
+    "title: 'Catalogue Robalex'",
     "kicker: 'Signalisation et sécurité routière'",
     'Liste des',
     'signaux OSR',

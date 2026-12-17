@@ -34,26 +34,26 @@ type CatalogueCard = {
 const mainCatalogues: CatalogueCard[] = [
   {
     badge: 'Catalogue Triopan',
-    title: 'Catalogue Triopan',
+    title: 'Catalogue signaux pliants Triopan',
     kicker: 'Signaux pliants',
     description:
       "En tant que représentant officiel de Triopan SA en Suisse romande, nous mettons à disposition le catalogue de référence pour les signaux pliants et accessoires Triopan.",
-    image: '/images/catalogue-triopan-cover-2026.webp?v=2026-10-29-2',
+    image: '/images/catalogue-triopan-cover-2026.webp',
     imageAlt: 'Couverture du catalogue Triopan',
-    href: '/catalogues/catalogue-triopan.pdf?v=2026-10-29-2',
-    buttonLabel: 'Télécharger le catalogue',
+    href: '/catalogues/catalogue-signaux-pliants-triopan.pdf',
+    buttonLabel: 'Télécharger le catalogue Triopan',
     tone: 'red',
   },
   {
     badge: 'Robalex Signalisation Sàrl',
-    title: 'Catalogue 2026',
+    title: 'Catalogue Robalex',
     kicker: 'Signalisation et sécurité routière',
     description:
       'Notre catalogue couvre l’ensemble de notre gamme de produits de signalisation et sécurité routière : flashs, panneaux, cônes, barrières, miroirs, mobilier urbain, balisage et matériel de chantier.',
-    image: '/images/catalogue-robalex-cover-2026.webp?v=2026-10-29-2',
-    imageAlt: 'Couverture du catalogue 2026 Robalex Signalisation Sàrl',
-    href: '/catalogues/catalogue-robalex.pdf?v=2026-10-29-2',
-    buttonLabel: 'Télécharger le catalogue',
+    image: '/images/catalogue-robalex-cover-2026.webp',
+    imageAlt: 'Couverture du catalogue Robalex Signalisation Sàrl',
+    href: '/catalogues/catalogue-robalex.pdf',
+    buttonLabel: 'Télécharger le catalogue Robalex',
     tone: 'navy',
   },
 ]
@@ -172,7 +172,7 @@ export default function NosCatalogues() {
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <a
-                  href="/catalogues/Robalex_Signaux_Routiers.pdf?v=2026-10-29-2"
+                  href="/catalogues/Robalex_Signaux_Routiers.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Télécharger la liste des signaux OSR - ouverture dans un nouvel onglet"

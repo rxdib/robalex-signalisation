@@ -1,0 +1,48 @@
+{
+  "redirects": [
+    {
+      "source": "/catalogues/catalogue-triopan.pdf",
+      "destination": "/catalogues/catalogue-signaux-pliants-triopan.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/images/Robalex_Catalogue_Signaux-pliants-Triopan.pdf",
+      "destination": "/catalogues/catalogue-signaux-pliants-triopan.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/images/Robalex_Catalogue_Signalisation-:oldName(.*)_2025.pdf",
+      "destination": "/catalogues/catalogue-robalex.pdf",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/catalogues/catalogue-signaux-pliants-triopan.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://www.robalex-signalisation.ch/catalogues/catalogue-signaux-pliants-triopan.pdf>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/catalogues/catalogue-robalex.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://www.robalex-signalisation.ch/catalogues/catalogue-robalex.pdf>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/catalogues/Robalex_Signaux_Routiers.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://www.robalex-signalisation.ch/catalogues/Robalex_Signaux_Routiers.pdf>; rel=\"canonical\""
+        }
+      ]
+    }
+  ]
+}

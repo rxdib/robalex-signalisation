@@ -14,14 +14,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/nos-produits/', lastModified: '2026-08-31', changeFrequency: 'weekly' as const, priority: 0.9 },
     { path: '/twong/', lastModified: '2026-08-31', changeFrequency: 'monthly' as const, priority: 0.9 },
     { path: '/contact/', lastModified: '2026-08-31', changeFrequency: 'monthly' as const, priority: 0.85 },
-    { path: '/nos-catalogues/', lastModified: '2026-10-29', changeFrequency: 'monthly' as const, priority: 0.8 },
+    { path: '/nos-catalogues/', lastModified: '2026-12-17', changeFrequency: 'monthly' as const, priority: 0.8 },
     { path: '/a-propos/', lastModified: '2026-06-16', changeFrequency: 'monthly' as const, priority: 0.75 },
   ]
 
-  return pages.map((page) => ({
+  const catalogues = [
+    '/catalogues/catalogue-signaux-pliants-triopan.pdf',
+    '/catalogues/catalogue-robalex.pdf',
+    '/catalogues/Robalex_Signaux_Routiers.pdf',
+  ]
+
+  const pageEntries = pages.map((page) => ({
     url: `${SITE_URL}${page.path}`,
     lastModified: new Date(page.lastModified),
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }))
+
+  return [...pageEntries, ...catalogues.map(path => ({ url: SITE_URL + path }))]
 }
